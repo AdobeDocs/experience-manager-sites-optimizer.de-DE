@@ -124,7 +124,7 @@ Klare Überschriften, Titel und Beschreibungen können das Thema einer Seite ver
 
 ### Verwandte Dokumentation
 
-- [Erste Schritte mit Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [Möglichkeit „Ungültige oder fehlende Metadaten“](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Erste Schritte mit Adobe Sites Optimizer](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [Möglichkeit „Ungültige oder fehlende Metadaten“](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [So generiert Google Titellinks](https://developers.google.com/search/docs/appearance/title-link)
 - [So generiert Google Suchausschnitte](https://developers.google.com/search/docs/appearance/snippet)
