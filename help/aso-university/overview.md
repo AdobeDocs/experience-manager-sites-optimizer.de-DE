@@ -1,9 +1,9 @@
 ---
 title: Universität Adobe Sites Optimizer
 description: Erfahren Sie mehr über Website-Optimierung und SEO-Grundlagen und wie Sie mit der Sites Optimizer University auf Adobe Experience Manager Sites Optimizer-Chancen reagieren können.
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -25,7 +25,7 @@ Erkunden Sie Entwicklungen in den Bereichen Suche und KI und verstehen Sie, was 
 
 Was ist ein Personal AI Agent?
 
-**In Kürze verfügbar.** Erklären Sie, was persönliche KI-Agenten sind, wie sie sich von Chatbots unterscheiden und wie sie Menschen dabei helfen können, Aufgaben auszuführen.
+Erklären Sie, was persönliche KI-Agenten sind, wie sie sich von Chatbots unterscheiden und wie sie Menschen dabei helfen können, Aufgaben auszuführen.
 
 [Demnächst verfügbar](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ Erfahren Sie, was Opportunities in Adobe Sites Optimizer bedeuten, warum sie von
 
 Autofix bei Source: Überprüfen und Anwenden von Optimierungen
 
-**In Kürze verfügbar.** Erläutern Sie, was eine Korrektur an der Quelle bedeutet, und demonstrieren Sie den Überprüfungs- und Anwendungsprozess für eine unterstützte Opportunity.
+Erläutern Sie, was eine Korrektur an der Quelle bedeutet, und demonstrieren Sie den Überprüfungs- und Anwendungsprozess für eine unterstützte Opportunity.
 
 [Demnächst verfügbar](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ Autofix bei Source: Überprüfen und Anwenden von Optimierungen
 
 Beschädigte interne Links: Navigationsprobleme suchen und beheben
 
-**In Kürze verfügbar.** Erklären Sie, wie sich fehlerhafte interne Links auf die Navigation auswirken, und zeigen Sie, wie Sie sie in Adobe Sites Optimizer überprüfen und beheben können.
+Erklären Sie, wie sich fehlerhafte interne Links auf die Navigation auswirken, und zeigen Sie, wie Sie sie in Adobe Sites Optimizer überprüfen und beheben können.
 
 [Demnächst verfügbar](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ Beschädigte interne Links: Navigationsprobleme suchen und beheben
 
 Unterbrochene Backlinks: Überprüfen und Beheben verlorener Verbindungen
 
-**In Kürze verfügbar.** Beschreiben Sie fehlerhafte Backlinks, warum sie wichtig sind und wie Sie die von Adobe Sites Optimizer empfohlenen Aktionen überprüfen können.
+Beschreiben Sie fehlerhafte Backlinks, warum sie wichtig sind und wie Sie die von Adobe Sites Optimizer empfohlenen Aktionen überprüfen können.
 
 [Demnächst verfügbar](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ Unterbrochene Backlinks: Überprüfen und Beheben verlorener Verbindungen
 
 Bild Alt-Text: Überprüfen und verbessern Sie Ihre Beschreibungen
 
-**In Kürze verfügbar.** Erklären Sie den Zweck von Alternativtext und zeigen Sie, wie Sie Vorschläge für nützlichere Bildbeschreibungen überprüfen können.
+Erklären Sie den Zweck von Alternativtext und zeigen Sie, wie Sie Vorschläge für nützlichere Bildbeschreibungen überprüfen können.
 
 [Demnächst verfügbar](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -86,7 +86,7 @@ Erklären Sie die Rolle von H1-Überschriften und Meta-Tags und zeigen Sie dann,
 
 Inhalt frisch: Überprüfen und aktualisieren Sie Ihren Inhalt
 
-**In Kürze verfügbar.** Erklären Sie, was Inhalte veraltet macht und wie Adobe Sites Optimizer Kunden dabei helfen kann, Seiten zu identifizieren, die möglicherweise behoben werden müssen.
+Erklären Sie, was Inhalte veraltet macht und wie Adobe Sites Optimizer Kunden dabei helfen kann, Seiten zu identifizieren, die möglicherweise behoben werden müssen.
 
 [Demnächst verfügbar](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
