@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Sites Optimizer-Einstellungen
 
@@ -79,7 +79,7 @@ Wenn Ihre Inhaltsquellen-URL eine eigene SharePoint-Domain Ihres Unternehmens ve
 ##### Schritt 2b – Hinzufügen von API-Berechtigungen
 
 1. Navigieren Sie zu **API-Berechtigungen → Berechtigung hinzufügen → Microsoft Graph → Anwendungsberechtigungen**.
-2. Fügen Sie die beiden folgenden Angaben hinzu:
+2. Fügen Sie beide der folgenden Elemente hinzu:
    - `Sites.Selected` – Bereichsbasierter Zugriff auf bestimmte SharePoint-Website-Sammlungen.
    - `Files.SelectedOperations.Selected` – Dateizugriff ohne angemeldete Person.
 3. Klicken Sie für beides auf **Administratoreinverständnis erteilen**.
@@ -153,4 +153,8 @@ Klicken Sie auf **Verbindung überprüfen**, um den Zugriff zu bestätigen, und 
 4. Deaktivieren Sie **Personen benachrichtigen** und klicken Sie auf **Freigeben**.
 
 Nachdem die Freigabe abgeschlossen ist, klicken Sie im Dialogfeld auf **Verbindung überprüfen** und anschließend auf **Speichern**.
+
+## Preflight-Einstellungen
+
+Die Karte **PreFlight-Einstellungen** öffnet die Einstellungen für PreFlight-Prüfungen wie Links zum Ignorieren. Select **Einstellungen verwalten**, um sie zu öffnen. Sie können die Einstellungen für eine Site oder für Ihre gesamte Organisation ändern, wenn Sie über die entsprechenden Berechtigungen verfügen. Weitere Informationen finden Sie unter [Audit-Einstellungen vor einem Flug](./preflight/audit-settings.md).
 
