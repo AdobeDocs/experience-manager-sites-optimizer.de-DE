@@ -23,7 +23,7 @@ Sehen Sie sich die Lektion an und lesen Sie dann den Workflow im folgenden Artik
 
 Die Opportunity **H1- und Meta-Tags** in Adobe Sites Optimizer schlägt Verbesserungen für die Hauptüberschrift, das Titel-Tag und die Meta-Beschreibung einer Seite vor. Es führt Keyword-Recherchen, Seitenauswahl und Prüfungen des vorgeschlagenen Wortlauts zusammen, sodass Sie Empfehlungen überprüfen können, anstatt jede Änderung von Grund auf neu zu entwerfen. Sie entscheiden, welche Änderungen bearbeitet oder genehmigt werden sollen. Die Aktualisierung der Inhaltsquelle und die Veröffentlichung der Live-Seite sind separate Schritte.
 
-Eine entsprechende öffentliche Produktanleitung finden Sie unter [Ungültige oder fehlende Metadaten-Opportunity](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
+Eine entsprechende öffentliche Produktanleitung finden Sie unter [Ungültige oder fehlende Metadaten-Opportunity](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
 
 Dieser Artikel folgt dem Workflow, der im zugehörigen Video zur Adobe Sites Optimizer University demonstriert wird.
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer fasst die Erkennung von Metadatenproblemen, vorgeschlagene
 
 ### Möglichkeit „Ungültige oder fehlende Metadaten“
 
-In der Dokumentation [Ungültige oder fehlende Metadaten-Opportunities](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) von Adobe wird beschrieben, wie Metadatenprobleme identifiziert, vorgeschlagene Werte generiert, KI-Überlegungen angezeigt und Vorschläge bearbeitet werden. Das Video zu H1- und Meta-Tags zeigt den Überprüfungsprozess in der aufgezeichneten Benutzeroberfläche. Überprüfen Sie die aktuellen Verbindungsanforderungen, Berechtigungen und Bereitstellungsanweisungen für Ihre eigene Site, bevor Sie Änderungen anwenden.
+In der Dokumentation [Ungültige oder fehlende Metadaten-Opportunities](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) von Adobe wird beschrieben, wie Metadatenprobleme identifiziert, vorgeschlagene Werte generiert, KI-Überlegungen angezeigt und Vorschläge bearbeitet werden. Das Video zu H1- und Meta-Tags zeigt den Überprüfungsprozess in der aufgezeichneten Benutzeroberfläche. Überprüfen Sie die aktuellen Verbindungsanforderungen, Berechtigungen und Bereitstellungsanweisungen für Ihre eigene Site, bevor Sie Änderungen anwenden.
 
 ## Verwandte Dokumentation
 
-* [Erste Schritte mit Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Möglichkeit „Ungültige oder fehlende Metadaten“](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Erste Schritte mit Adobe Sites Optimizer](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Möglichkeit „Ungültige oder fehlende Metadaten“](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [So generiert Google Titellinks](https://developers.google.com/search/docs/appearance/title-link)
 * [So generiert Google Suchausschnitte](https://developers.google.com/search/docs/appearance/snippet)
 
