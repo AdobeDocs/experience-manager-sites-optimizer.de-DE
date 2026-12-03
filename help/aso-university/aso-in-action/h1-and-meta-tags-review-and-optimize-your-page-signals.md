@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -77,7 +77,7 @@ In dieser Lektion wird erläutert, wie Adobe Sites Optimizer Such- und Keyword-D
 
 Für jede relevante Gruppe wählt das System eine geeignete Seite aus. Dadurch wird verhindert, dass mehrere Seiten um denselben Suchzweck konkurrieren. Wenn nicht genügend Informationen vorhanden sind, um eine geeignete Übereinstimmung zu erzielen, kann eine Empfehlung verschoben werden.
 
-![Konzeptdiagramm zum Zuordnungsprozess der Lektion. Die Semrush-Suche und die Keyword-Daten informieren Gruppen von Abfragen mit ähnlichem Zweck. Eine relevante Gruppe wird einer passenden geeigneten Seite zugeordnet. Recommendations werden für ihre H1-, Titel-Tag- und Meta-Beschreibung separat bewertet. Daher muss nicht jedes Tag geändert werden. Eine Empfehlung kann zurückgestellt werden, wenn nicht genügend Informationen für eine geeignete Übereinstimmung vorhanden sind.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Konzeptdiagramm zum Zuordnungsprozess der Lektion. Die Semrush-Suche und die Keyword-Daten informieren Gruppen von Abfragen mit ähnlichem Zweck. Eine relevante Gruppe wird einer passenden geeigneten Seite zugeordnet. Recommendations werden für ihre H1-, Titel-Tag- und Meta-Beschreibung separat bewertet. Daher muss nicht jedes Tag geändert werden. Eine Empfehlung kann zurückgestellt werden, wenn nicht genügend Informationen für eine geeignete Übereinstimmung vorhanden sind.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *Die Lektion verbindet den Suchzweck mit einer geeigneten Seite und wertet dann die Empfehlungen für jedes Tag separat aus.*
 
@@ -95,13 +95,13 @@ In der exemplarischen Vorgehensweise wird Frescopa Coffee mit vorbereiteten Beis
 
 1. **Bestehende Empfehlung und Empfehlung vergleichen.** Überprüfen Sie, ob der vorgeschlagene Text den Betreff, die Produkte und die Behauptungen der Seite widerspiegelt. Eine Keyword-Übereinstimmung ist nur dann nützlich, wenn sie zum Inhalt passt.
 
-   ![Die Tabelle Meta-Tags korrigieren vergleicht die Werte „Existing“ und „Recommendation“ für H1, Meta Title und Meta Description.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![Die Tabelle Meta-Tags korrigieren vergleicht die Werte „Existing“ und „Recommendation“ für H1, Meta Title und Meta Description.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Vorhandenen Wortlaut mit jeder Empfehlung vergleichen. Frescopa Coffee bereitete Beispieldaten vor, die um 05:43 Uhr im Video erfasst wurden.*
 
 1. **KI-Begründung für offene Ansicht.** Lesen Sie die Erklärung zusammen mit der Seite selbst. Die Begründung stützt die Entscheidung; sie ist kein Ersatz für die Überprüfung der Fakten.
 
-   ![Im Pop-up mit den KI-Beweggründen wird erläutert, wie der vorgeschlagene Titel die Kaffee- und Kaffeepads in Säcken der Seite verdeutlicht, während der Freskopname beibehalten wird.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![Im Pop-up mit den KI-Beweggründen wird erläutert, wie der vorgeschlagene Titel die Kaffee- und Kaffeepads in Säcken der Seite verdeutlicht, während der Freskopname beibehalten wird.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Lesen Sie die KI-Begründung zusammen mit der Seite, bevor Sie den Wortlaut akzeptieren. Vorbereitete Beispieldaten, erfasst um 06:01.*
 
@@ -109,7 +109,7 @@ In der exemplarischen Vorgehensweise wird Frescopa Coffee mit vorbereiteten Beis
 
 1. **Wählen Sie die entsprechende Abschlussaktion aus.** Verwenden Sie **Als bereitgestellt markieren** nur, um eine an anderer Stelle abgeschlossene Änderung aufzuzeichnen. Um genehmigte Zeilen über eine unterstützte Verbindung anzuwenden, verwendet der demonstrierte Workflow **Bereitstellung für Autor**.
 
-   ![Es sind drei Empfehlungszeilen ausgewählt und die Schaltfläche „Für Autor bereitstellen“ ist aktiviert. Ein Banner gibt die lokale Simulation an: Keine Site-Änderungen.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Es sind drei Empfehlungszeilen ausgewählt und die Schaltfläche „Für Autor bereitstellen“ ist aktiviert. Ein Banner gibt die lokale Simulation an: Keine Site-Änderungen.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select hat Zeilen vor Verwendung von „Für Autor bereitstellen“ geprüft. Lokale Simulation mit vorbereiteten Beispieldaten, erfasst bei 06:21:, ohne Änderungen an der Site. Beim Aktualisieren der Quelle wird die Seite nicht veröffentlicht.*
 
