@@ -17,7 +17,7 @@ ht-degree: 0%
 
 Von **Angel Wu**, SEO/GEO Content Strategist
 
->[!VIDEO](https://video.tv.adobe.com/v/3508901/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508908/?captions=ger&learn=on){transcript=true}
 
 Sehen Sie sich die Lektion an und lesen Sie dann den Workflow im folgenden Artikel. In dieser exemplarischen Vorgehensweise werden die vorbereiteten Beispieldaten für Frescopa-Kaffee und die lokal simulierte Bereitstellung verwendet.
 
