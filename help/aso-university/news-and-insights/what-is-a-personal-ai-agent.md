@@ -17,7 +17,7 @@ ht-degree: 2%
 
 Von **Quentin Yacoub**, SEO/GEO-Spezialist
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509220/?captions=ger&learn=on&enablevpops)
 
 Ein persönlicher KI-Agent ist ein KI-Assistent, der ein Ziel von einer Person übernimmt und es im Internet für sie vervollständigt. Es verwendet einen eigenen Browser, um Formulare zu suchen, zu klicken und auszufüllen, und es funktioniert weiter, nachdem die Person die App geschlossen hat. Im Gegensatz zu einem Chatbot, der Ihre Seiten liest, um eine Frage zu beantworten, betreibt ein Agent Ihre Site, sodass sie eine Oberfläche benötigt, die sie verwenden kann. Ihre Seiten barrierefrei zu machen, ist die praktischste Art der Vorbereitung, und dieselben Fehlerbehebungen helfen auch den Benutzern.
 
