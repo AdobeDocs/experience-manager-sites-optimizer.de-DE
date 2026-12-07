@@ -143,7 +143,7 @@ AEM Sites Optimizer kann Probleme mit der Barrierefreiheit auf Ihrer Site erkenn
 
 ### Möglichkeit „Probleme mit der Barrierefreiheit“
 
-Die Opportunity [Probleme mit der Barrierefreiheit](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) listet jedes Problem mit der zugehörigen WCAG-Richtlinie, den Auswirkungen auf Benutzende, die fehlschlagenden Elemente und deren Position auf der Seite auf. KI-generierte Vorschläge werden unter **Beheben des Problems** angezeigt. Für die automatische Bereitstellung von Fehlerbehebungen ist Sites Optimizer Ultimate erforderlich. Andernfalls benachrichtigt **Genehmigung anfordern** den AEM-Site-Administrator. Überprüfen Sie die aktuelle Dokumentation für die Anforderungen Ihrer Site, bevor Sie Änderungen anwenden.
+Die Opportunity [Probleme mit der Barrierefreiheit](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) listet jedes Problem mit der zugehörigen WCAG-Richtlinie, den Auswirkungen auf Benutzende, die fehlschlagenden Elemente und deren Position auf der Seite auf. KI-generierte Vorschläge werden unter **Beheben des Problems** angezeigt. Für die automatische Bereitstellung von Fehlerbehebungen ist Sites Optimizer Ultimate erforderlich. Andernfalls benachrichtigt **Genehmigung anfordern** den AEM-Site-Administrator. Überprüfen Sie die aktuelle Dokumentation für die Anforderungen Ihrer Site, bevor Sie Änderungen anwenden.
 
 ## Häufig gestellte Fragen {#faq}
 
@@ -157,8 +157,8 @@ Nein. Die Barrierefreiheit beseitigt gängige Hindernisse wie unbenannte Schaltf
 
 ## Verwandte Dokumentation {#related-documentation}
 
-* [Erste Schritte mit AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Möglichkeit „Probleme mit der Barrierefreiheit“](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Erste Schritte mit AEM Sites Optimizer](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Möglichkeit „Probleme mit der Barrierefreiheit“](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI-Entwicklerdokumentation: Agentenzugriff](https://developers.openai.com/commerce/agent-access)
 * [Was ist Poppy: das Personal Agent Protocol?](what-is-poppy-the-personal-agent-protocol.md)

@@ -218,7 +218,7 @@ Formulare, bei denen ein Tool einen persönlichen Agenten viele Schritte spart u
 * [WebMCP-Erklärer, W3C Web Machine Learning Community Group](https://github.com/webmachinelearning/webmcp)
 * [WebMCP, Chrome für Entwickler](https://developer.chrome.com/docs/ai/webmcp)
 * [Site-Tools, ChatGPT Lernen](https://learn.chatgpt.com/docs/webmcp)
-* [Probleme mit der Barrierefreiheit, AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Probleme mit der Barrierefreiheit, AEM Sites Optimizer](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## Über den Autor
 

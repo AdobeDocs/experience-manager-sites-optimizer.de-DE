@@ -145,7 +145,7 @@ AEM Sites Optimizer kann bei mehreren dieser Schritte helfen, von der Behebung v
 
 ### Möglichkeit „Probleme mit der Barrierefreiheit“
 
-Bei der Gelegenheit zu [Problemen mit der Barrierefreiheit](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) werden Probleme mit der Barrierefreiheit auf Ihrer Site festgestellt und jedes Problem den Web Content Accessibility Guidelines (WCAG) zugeordnet. Für jedes Problem werden die Richtlinie, die Auswirkungen auf Benutzende, die fehlschlagenden Elemente und deren Position auf der Seite mit KI-generierten Vorschlägen unter **Beheben des Problems** angezeigt. Für die automatische Bereitstellung von Fehlerbehebungen ist Sites Optimizer Ultimate erforderlich. Andernfalls sendet **Genehmigung anfordern** eine E-Mail mit den Details der Fehlerbehebung an den Administrator der AEM-Site.
+Bei der Gelegenheit zu [Problemen mit der Barrierefreiheit](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) werden Probleme mit der Barrierefreiheit auf Ihrer Site festgestellt und jedes Problem den Web Content Accessibility Guidelines (WCAG) zugeordnet. Für jedes Problem werden die Richtlinie, die Auswirkungen auf Benutzende, die fehlschlagenden Elemente und deren Position auf der Seite mit KI-generierten Vorschlägen unter **Beheben des Problems** angezeigt. Für die automatische Bereitstellung von Fehlerbehebungen ist Sites Optimizer Ultimate erforderlich. Andernfalls sendet **Genehmigung anfordern** eine E-Mail mit den Details der Fehlerbehebung an den Administrator der AEM-Site.
 
 ### Optimierung von Personal Agents (Betaversion)
 
@@ -169,8 +169,8 @@ Nicht unbedingt. Beide sind einen Test wert, aber keiner davon ist bisher bewies
 
 ## Verwandte Dokumentation {#related-documentation}
 
-* [Erste Schritte mit AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Möglichkeit „Probleme mit der Barrierefreiheit“](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Erste Schritte mit AEM Sites Optimizer](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Möglichkeit „Probleme mit der Barrierefreiheit“](https://experienceleague.adobe.com/de/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI-Entwicklerdokumentation: Agentenzugriff](https://developers.openai.com/commerce/agent-access)
 * [Cloudflare-Änderungsprotokoll: neue Optionen zum Verwalten von KI-Traffic](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)
