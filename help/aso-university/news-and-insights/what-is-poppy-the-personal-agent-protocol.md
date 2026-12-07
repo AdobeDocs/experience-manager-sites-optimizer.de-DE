@@ -46,7 +46,7 @@ und welchen Pfad der Agent verwendet, um die Aufgabe zu erledigen.
 
 Meta und Sierra gaben Poppy am 6. Oktober 2026 bekannt und veröffentlichten Version 1.0 am 13. November 2026. Muse, Metas
 Personal Agent, ist der erste persönliche Agent, der es unterstützt, und Poppy ist für jeden, der Muse seit dem verwendet
-13. November. In meinen Tests hat Muse die Poppy-Datei angefordert, wenn sie auf einer Website mit ihrem Browser navigiert ist. Sie hat nicht angefordert
+&#x200B;13. November. In meinen Tests hat Muse die Poppy-Datei angefordert, wenn sie auf einer Website mit ihrem Browser navigiert ist. Sie hat nicht angefordert
 wenn es nur eine Seite zum Lesen abgerufen hat.
 
 ## Warum ist Mohn wichtig?
@@ -170,7 +170,7 @@ Die Reihenfolge der Aufrufe und der Umgang mit allgemeinen Ergebnissen.
 1. **Testen Sie mit echten persönlichen Agenten,**, und überprüfen Sie Ihre Einrichtung mit dem Validator im Poppy-Implementierungs-Kit. Agenten sind
 Schnelles Ändern, also testen Sie weiter, was auf Ihrer Site funktioniert.
 
-Um zu sehen, wie persönliche Agenten Ihre Website heute erleben, führen [ eine kostenlose Prüfung durch.](https://sitesoptimizer.live/agent-ready)
+Um zu sehen, wie persönliche Agenten Ihre Website heute erleben, führen [&#x200B; eine kostenlose Prüfung durch.](https://sitesoptimizer.live/agent-ready)
 wie gut sie es erreichen und lesen können.
 
 ## Wie kann AEM helfen?

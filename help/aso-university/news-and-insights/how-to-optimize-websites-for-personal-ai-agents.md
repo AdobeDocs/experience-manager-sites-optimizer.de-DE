@@ -68,7 +68,7 @@ Die Suche und die Inhaltsarbeit, die Sie bereits ausführen, wird übernommen. N
 
 Der Zugriff beginnt mit einer Entscheidung: Welche Agenten möchten Sie willkommen heißen? Die Blockierung einiger Agenten ist eine gültige Entscheidung, solange die von Ihnen getroffene Entscheidung in Ihrem Setup tatsächlich angewendet wird.
 
-Aus der Erfahrung des Moderators ist der häufigste Blocker heute nicht robots.txt. Es ist das Content Delivery Network (CDN) oder die Firewall. In der OpenAI-eigenen Anleitung wird auch darauf hingewiesen, dass Firewalls den Cloud-Browser [ blockieren oder unterbrechen können](https://developers.openai.com/commerce/agent-access). Drei zu prüfende Situationen:
+Aus der Erfahrung des Moderators ist der häufigste Blocker heute nicht robots.txt. Es ist das Content Delivery Network (CDN) oder die Firewall. In der OpenAI-eigenen Anleitung wird auch darauf hingewiesen, dass Firewalls den Cloud-Browser [&#x200B; blockieren oder unterbrechen können](https://developers.openai.com/commerce/agent-access). Drei zu prüfende Situationen:
 
 | Was im Weg steht | Vorgehensweise |
 |---|---|
