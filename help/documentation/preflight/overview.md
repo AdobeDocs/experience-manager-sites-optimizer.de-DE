@@ -10,9 +10,9 @@ topic_v2:
     internal-label: Metadata
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '391'
 ht-degree: 48%
 ---
 # AEM Sites Optimizer Preflight
@@ -21,11 +21,11 @@ ht-degree: 48%
 
 >[!NOTE]
 >
->Ab [AEM 2026.7.0 (Version 27083)](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-7-0#release-27083) ist Preflight in die Symbolleiste des AEM Sites-Seiteneditors integriert. Siehe [Preflight-Einrichtung](./setup.md) für Details.
+>Ab [AEM 2026.7.0 (Version 27083)](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-7-0#release-27083) ist Preflight in die Symbolleiste des AEM Sites-Seiteneditors integriert. Siehe [Preflight-Setup](./setup.md) für Details.
 
 Preflight in AEM Sites Optimizer hilft Ihnen bei der Validierung und Optimierung von Seiten vor der Live-Schaltung, indem es Inhalte und Struktur analysiert und Chancen mit umsetzbaren Empfehlungen aufzeigt. Er wurde für Autorinnen und Autoren, Marketing-Fachleute und Entwickelnde entwickelt, die sicherstellen möchten, dass Seiten hochwertig und leistungsstark sind und veröffentlicht werden können, während die Nacharbeit reduziert wird.
 
-Sie starten Preflight aus Ihrer Authoring-Umgebung und wählen **Seite analysieren**, um die Audits durchzuführen. Bei einer Prüfung wird ein Aspekt Ihrer Seite bewertet, z. B. die Metadaten- oder Überschriftenstruktur, und bei der Prüfung vor dem Flug werden zugehörige Prüfungen in Kategorien wie **SEO** und **Barrierefreiheit** zusammengefasst. Preflight zeigt dann den Prozentsatz der Audits an, die für die Seite bestanden wurden, zusammen mit den gefundenen Opportunitys - die spezifischen Dinge, die Sie verbessern können, jeweils mit einer umsetzbaren Empfehlung.
+Sie starten Preflight in Ihrer Authoring-Umgebung und wählen **Seite analysieren**, um ihre Prüfungen durchzuführen. Eine Prüfung bewertet einen Aspekt Ihrer Seite, z. B. Metadaten, Überschriftenstruktur oder Farbkontrast, und gruppiert verwandte Prüfungen vor dem Flug in Kategorien, z. B. **SEO** und **Barrierefreiheit**. Preflight zeigt dann den Prozentsatz der Audits an, die für die Seite bestanden wurden, zusammen mit den gefundenen Opportunitys - die spezifischen Dinge, die Sie verbessern können, jeweils mit einer umsetzbaren Empfehlung.
 
 ## Erste Schritte mit Preflight
 
@@ -59,7 +59,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./opportunities/accessibility.md" target="_blank" rel="referrer" title="PreFlight-Zugänglichkeitsprüfungen">PreFlight-Zugänglichkeitsprüfungen</a>
+                        <a href="./opportunities/accessibility.md" target="_blank" rel="referrer" title="PreFlight-Zugänglichkeitsprüfungen">Barrierefreiheits-Audits vor dem Flug</a>
                     </p>
                     <p class="is-size-6">Erfahren Sie mehr über die Preflight-Zugänglichkeitsprüfungen in Sites Optimizer.</p>
                 </div>
@@ -82,7 +82,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./opportunities/seo.md" target="_blank" rel="referrer" title="Preflight-SEO-Audits">Preflight-SEO-Audits</a>
+                        <a href="./opportunities/seo.md" target="_blank" rel="referrer" title="Preflight-SEO-Audits">SEO-Audits vor dem Flug</a>
                     </p>
                     <p class="is-size-6">Erfahren Sie mehr über die Preflight-SEO-Audits in Sites Optimizer.</p>
                 </div>
