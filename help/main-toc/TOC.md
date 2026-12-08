@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: Dies ist eine Beschreibung für das Benutzerhandbuch, die auf der Landingpage angezeigt wird.
-source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '169'
+source-wordcount: '171'
 ht-degree: 92%
 ---
 
@@ -76,6 +76,7 @@ ht-degree: 92%
           + [Kanonisch](/help/documentation/preflight/opportunities/seo/canonical.md)
           + [Textgröße](/help/documentation/preflight/opportunities/seo/body-size.md)
           + [Lorem ipsum](/help/documentation/preflight/opportunities/seo/lorem-ipsum.md)
+          + [Begriffssuche](/help/documentation/preflight/opportunities/seo/term-search.md)
   + [Einstellungen](/help/documentation/settings.md)
   + [Jira-Integration](/help/documentation/jira-integration-guide.md)
   + [Versionshinweise](/help/documentation/release-notes.md)
