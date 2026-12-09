@@ -1,10 +1,10 @@
 ---
 title: Universität Adobe Sites Optimizer
 description: Erfahren Sie mehr über Website-Optimierung und SEO-Grundlagen und wie Sie mit der Sites Optimizer University auf Adobe Experience Manager Sites Optimizer-Chancen reagieren können.
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 2%
+source-wordcount: '517'
+ht-degree: 3%
 ---
 
 # Universität Adobe Sites Optimizer
@@ -27,7 +27,7 @@ Was ist ein persönlicher KI-Agent?
 
 Erfahren Sie, wie persönliche KI-Agenten mit Websites interagieren und wie Sie sich auf ihre Besuche vorbereiten.
 
-[Ansehen](news-and-insights/what-is-a-personal-ai-agent.md)
+[Demnächst verfügbar](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![Dashboard für Bereitschaft für die persönliche Agentenoptimierung](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -36,7 +36,7 @@ Wie optimiert man eine Website für persönliche KI-Agenten?
 
 Erfahren Sie, wie Sie Agenten dabei unterstützen, auf Ihre Website zuzugreifen, sie zu lesen und zu verwenden, und testen Sie, ob sie Aufgaben ausführen können.
 
-[Lesen](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[Demnächst verfügbar](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![Was ist Poppy: das Personal Agent Protocol?](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -45,7 +45,7 @@ Was ist Poppy: das Personal Agent Protocol?
 
 Erfahren Sie, wie Unternehmen mit persönlichen KI-Agenten arbeiten können und wie Kunden den Zugriff steuern.
 
-[Ansehen](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[Demnächst verfügbar](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![Was ist WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -54,7 +54,7 @@ Was ist WebMCP
 
 Erfahren Sie, wie Websites Tools für Agenten bereitstellen können, die im Browser verwendet werden.
 
-[Ansehen](news-and-insights/what-is-webmcp.md)
+[Demnächst verfügbar](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
