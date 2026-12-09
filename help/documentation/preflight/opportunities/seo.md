@@ -5,9 +5,9 @@ badgePreflightSEO: label="PreFlight - SEO" type="Caution" url="./seo.md" tooltip
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # Preflight - SEO-Audits
@@ -27,5 +27,6 @@ Die SEO-Kategorie umfasst die folgenden Audits:
 * [Kanonisch](./seo/canonical.md) - Prüft den kanonischen Link der Seite.
 * [Textkörpergröße](./seo/body-size.md) - Prüft die Menge des Textkörperinhalts auf der Seite.
 * [Lorem ipsum](./seo/lorem-ipsum.md) - Erkennt im Inhalt verbleibenden Platzhaltertext.
+* [Begriffssuche](./seo/term-search.md): Sucht nach Wörtern und Ausdrücken, die für Ihr Unternehmen oder Ihre Site konfiguriert sind, einschließlich empfohlener optionaler Ersetzungen.
 
 Einige dieser Audits verfügen über Einstellungen, die Sie für Ihre Site ändern können, z. B. zu ignorierende Links. Siehe [Audit-Einstellungen vor einem Flug](../audit-settings.md).

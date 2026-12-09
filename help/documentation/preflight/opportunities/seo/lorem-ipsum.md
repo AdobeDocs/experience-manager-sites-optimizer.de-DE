@@ -5,14 +5,18 @@ badgePreflightSEO: label="PreFlight - SEO" type="Caution" url="../seo.md" toolti
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Preflight - Lorem-ipsum-Audit
 
-Der **Lorem-Ipsum**-Audit erkennt Platzhaltertext, der in Ihrem Seiteninhalt hinterlassen wurde.
+Der Audit **Lorem ipsum** erkennt Platzhaltertext, der in Ihrem Seiteninhalt hinterlassen wurde.
+
+>[!NOTE]
+>
+>Der Lorem-ipsum-Audit wird nicht mehr unterstützt. Verwenden Sie stattdessen den [Audit für die Begriffssuche](./term-search.md). Die Termsuche muss für Ihre Site vor ihrer Verwendung aktiviert werden. `lorem ipsum` als Suchbegriff konfigurieren, um weiter nach diesem Platzhaltersatz zu suchen. Während beide Prüfungen aktiviert sind, wird jeder übereinstimmende Ort sowohl unter **Lorem-Ipsum** als auch unter **Begriffssuche** gemeldet, bis der Lorem-Ipsum-Audit entfernt wird.
 
 ## Warum das wichtig ist
 
@@ -37,13 +41,13 @@ Die Prüfung sucht nach der Phrase „lorem ipsum“ in einer beliebigen Kombina
 
 ## Bekannte Einschränkungen
 
-* **Nur „lorem ipsum“:** anderer Platzhaltertext, wie „TBD“ oder andere lateinische Füllwörter ohne „lorem ipsum“, wird nicht erkannt.
-* **Auf Seite hervorheben:** ist für den Seitentitel oder die Metadaten nicht verfügbar, da sie nicht auf der Seite angezeigt werden. Verwenden Sie **Details** und das Feld **Element**, um den Text zu finden.
+* **Nur „lorem ipsum“:** anderer Platzhaltertext, wie „TBD“ oder andere lateinische Füllwörter ohne „lorem ipsum“, wird nicht erkannt. Um nach konfigurierten Wörtern und Wortgruppen zu suchen, verwenden Sie den [Term Search-Audit](./term-search.md).
+* **Hervorhebung auf Seite:** ist für den Seitentitel oder die Metadaten nicht verfügbar, da sie nicht auf der Seite angezeigt werden. Verwenden Sie **Details** und das Feld **Element**, um den Text zu finden.
 
 ## Beheben von Problemen
 
-Überprüfen Sie **Details** auf die Position des Textes, z. B. Seitentitel, Alternativtext oder Überschrift. **Recommendation** erläutert, wie dies behoben werden kann, und das Feld **Element** zeigt den Text innerhalb des Tags an.
+Überprüfen Sie **Details** auf die Position des Textes, z. B. Seitentitel, Alternativtext oder Überschrift. **Empfehlung** erläutert, wie Sie dies beheben können, und das Feld **Element** zeigt den Text innerhalb seines Tags an.
 
-Verwenden Sie **Hervorheben auf Seite** sofern verfügbar. Ein ausgeblendetes Element kann an anderen Bildschirmgrößen oder in einem Menü oder Dialogfeld angezeigt werden.
+Verwenden Sie **Hervorhebung auf Seite**, sofern verfügbar. Ein ausgeblendetes Element kann an anderen Bildschirmgrößen oder in einem Menü oder Dialogfeld angezeigt werden.
 
-Ersetzen oder entfernen Sie den Platzhaltertext. Beschreiben Sie das Bild oder das Steuerelement für Alt-Text und Barrierefreiheitsbeschriftungen. Weitere Anleitungen [&#x200B; Sie unter &#x200B;](../../audit-results.md) in Preflight prüfen.
+Ersetzen oder entfernen Sie den Platzhaltertext. Beschreiben Sie das Bild oder das Steuerelement für Alt-Text und Barrierefreiheitsbeschriftungen. Siehe [Audit-Ergebnisse in Preflight](../../audit-results.md) für weitere Anleitungen.

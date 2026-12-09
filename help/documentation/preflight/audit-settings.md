@@ -4,9 +4,9 @@ description: Erfahren Sie, wie Sie Preflight-Prüfungen für eine Site oder für
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '2010'
+source-wordcount: '2412'
 ht-degree: 1%
 ---
 # Audit-Einstellungen vor einem Flug
@@ -21,6 +21,7 @@ Die folgenden Audits verfügen über Einstellungen:
 |---|---|---|
 | [Externe Links](./opportunities/seo/external-links.md) | **Zu ignorierende Domains** | Links zu diesen Domains und deren Subdomains werden nicht überprüft oder gemeldet. |
 | [Interne Links](./opportunities/seo/internal-links.md) | **Zu ignorierende URLs** | Links, die mit diesen Einträgen übereinstimmen, werden nicht geprüft, gezählt oder gemeldet. |
+| [Begriffssuche](./opportunities/seo/term-search.md) | **Suchbegriffe** | Sucht konfigurierte Wörter und Wortgruppen mit optionalen empfohlenen Ersetzungen. |
 
 ## Preflight-Einstellungen öffnen
 
@@ -59,6 +60,7 @@ https://experience.adobe.com/#/@<org>/sites-optimizer/sites/<site id>/settings/p
 |---|---|
 | Externe Links | `external-links-preflight` |
 | Interne Links | `internal-links-preflight` |
+| **Begriffssuche** | `term-search` |
 
 Ohne den Parameter `audit` wird die Seite geöffnet, wobei alle Prüfungen reduziert sind. Dies geschieht auch, wenn der Wert nicht in der Tabelle enthalten ist oder wenn der Audit für die Site nicht ausgeführt wird. In diesen Fällen entfernt die Seite auch den Parameter aus der URL.
 
@@ -96,9 +98,13 @@ Auf der Seite werden die Einträge beider Listen in einer Tabelle angezeigt. Die
 
 Die nächste Spalte, die nach der Einstellung benannt wird, z. B. **zu ignorierende URLs**, zeigt den Eintrag an. Wenn Sie den Eintrag ändern können, verfügt seine Zeile auch über die Schaltflächen Bearbeiten und Entfernen .
 
+Für zu ignorierende **Domains** und zu ignorierende **URLs** gelten die folgenden Regeln:
+
 * Ein Eintrag für diese Website kann einen Organisationseintrag nicht wiederholen, da der Organisationseintrag bereits für diese Website gilt. Auf der Seite **Dieser Eintrag gilt bereits für die Organisation.**
 * Wenn Sie einen Organisationseintrag hinzufügen, den die Liste für diese Website bereits enthält, entfernt die Seite den Eintrag aus der Liste für diese Website und teilt Ihnen dies mit. Die Listen anderer Sites ändern sich nicht.
 * Ein Eintrag kann in beiden Listen enthalten sein, wenn er zuvor in beiden Listen gespeichert wurde. Wenn Sie die Organisationseinstellungen ändern können und diesen Eintrag bearbeiten, beginnt das Dialogfeld mit **Organisation**. Ihre Änderung ersetzt beide Kopien.
+
+**Suchbegriffe** verwenden separate Spalten für **Suchtext** und **empfohlene Ersetzung**. Ein Site-Eintrag kann einen Organisationssuchbegriff wiederholen, um einen anderen Ersatz für diese Site bereitzustellen. Siehe [Begriffssuche: Suchbegriffe](#term-search-search-terms).
 
 ## Einträge hinzufügen, ändern und entfernen
 
@@ -198,3 +204,33 @@ Nachdem Sie einen Eintrag hinzugefügt haben, kann die Seite einen Hinweis in ih
 Auf der Seite wird kein Eintrag hinzugefügt, der bereits von einem breiteren Eintrag abgedeckt wird. `/a` ignoriert beispielsweise bereits `/a#top` und `https://www.example.com/a`, sodass Sie sie nicht hinzufügen können. Um nur die engeren Links zu ignorieren, entfernen Sie zuerst den breiteren Eintrag.
 
 Weitere Informationen zur Prüfung finden Sie unter [Prüfung interner Links](./opportunities/seo/internal-links.md).
+
+## Begriffssuche: Suchbegriffe
+
+Der Audit „Term Search“ findet die Wörter und Wortgruppen in **Suchbegriffen** und empfiehlt die für jeden konfigurierten Ersetzungen. Die Einstellungen für die **Begriffssuche** werden nur angezeigt, wenn die Prüfung für die Website aktiviert ist.
+
+### Suchbegriff hinzufügen
+
+1. [PreFlight-Einstellungen öffnen](#open-the-preflight-settings) und **Begriffssuche** erweitern.
+1. Wählen Sie unter **Suchbegriffe** **Hinzufügen** aus.
+1. Geben Sie **Suchtext** mit bis zu 200 Zeichen ein. Dieses Feld ist obligatorisch. Leerzeichen am Anfang und Ende werden entfernt, und aufeinander folgende Leerzeichen werden zu einem einzelnen Leerzeichen.
+1. Geben Sie optional eine **empfohlene Ersetzung** mit bis zu 500 Zeichen ein. Lassen Sie es leer, um Autorinnen und Autoren aufzufordern, den übereinstimmenden Text zu überprüfen, ohne eine bestimmte Formulierung zu empfehlen.
+1. Wenn Sie die Unternehmenseinstellungen ändern können, wählen Sie **Gilt für**: **Diese Website** oder **Organisation**.
+1. Select **Hinzufügen**, dann **Speichern** für die Prüfung. Bestätigen Sie bei Aufforderung alle organisationsweiten Änderungen.
+
+Jede Liste unterstützt bis zu 100 Begriffe, d. h. eine Website kann bis zu 200 Begriffe in ihren Site- und Organisationslisten verwenden. Eine empfohlene Ersetzung, die mit dem Suchtext nach der Normalisierung der Leerzeichen identisch ist, wird abgelehnt. Ein Ersatz, der nur die Groß-/Kleinschreibung ändert, z. B. `tbd` in `TBD`, ist zulässig.
+
+### Kombination von Site- und Organisationsbegriffen
+
+Der Audit prüft Begriffe aus beiden Listen. Beim Kombinieren von Einträgen wird der Suchtext unabhängig von der Groß-/Kleinschreibung verglichen:
+
+* Ein Site-Begriff, der nicht in der Organisationsliste enthalten ist, fügt einen weiteren zu überprüfenden Begriff hinzu.
+* Ein Site-Eintrag mit demselben Suchtext überschreibt die empfohlene Ersetzung des Unternehmens, wenn die Site einen Ersatz bereitstellt.
+* Bei einer leeren Site-Ersetzung bleibt der Ersatz für die Organisation erhalten. In der Tabelle wird die Ersetzung als vererbt angegeben.
+* Durch Entfernen eines Site-Eintrags wird der Organisationseintrag wiederhergestellt, sofern einer vorhanden ist. Dies hindert die Prüfung nicht daran, diesen Begriff der Organisation zu überprüfen.
+
+Verwenden Sie die Schaltflächen „Bearbeiten“ und „Entfernen“, um vorhandene Einträge zu ändern, und wählen Sie dann **Speichern**. Die Einstellungen gelten für den nächsten Preflight-Durchgang. Select **Erneut analysieren**, um eine Seite mit den gespeicherten Begriffen zu überprüfen.
+
+Es sind keine integrierten Begriffe vorhanden. Wenn beide Listen leer sind, wird ein aktivierter Termsearch-Audit als bestanden angezeigt, da nicht gesucht werden kann.
+
+Informationen zu übereinstimmenden Regeln und Anleitungen zum Beheben von Ergebnissen finden Sie unter [Term Search Audit](./opportunities/seo/term-search.md).
