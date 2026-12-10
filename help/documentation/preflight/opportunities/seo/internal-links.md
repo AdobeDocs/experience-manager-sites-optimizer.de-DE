@@ -5,9 +5,9 @@ badgePreflightSEO: label="PreFlight - SEO" type="Caution" url="../seo.md" toolti
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: b9b85a69fbf835d4e9e3268803f690b53e1d4e6e
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1621'
 ht-degree: 0%
 ---
 # Preflight - Prüfung interner Links
@@ -22,11 +22,16 @@ Ein defekter interner Link ist eine Sackgasse für den Leser und ein vergeudeter
 
 Die Prüfung zeigt für jeden internen Link, der eines der folgenden Probleme aufweist, eine Opportunity auf:
 
-* **Beschädigter Link:** Der Link gibt einen Fehler zurück, z. B. `Status 403` oder `Status 404`, oder gibt weiterhin `Status 500` oder `Status 501` zurück, nachdem Preflight es erneut versucht hat. Ein Link, der nach einer Umleitung zum Fehler führt, wird auf die gleiche Weise gemeldet.
+* **Beschädigter Link:** Der Link gibt `Status 404`, `Status 405` oder `Status 410` zurück oder wird in einer Schleife oder mehr als 20-mal umgeleitet. Ein Link, der einen dieser Fehler nach einer Umleitung erreicht, wird auf die gleiche Weise gemeldet.
 * **Nicht sicherer Link:** Der Link verwendet `http://` statt `https://`. Wenn die sichere Version derselben URL funktioniert, bietet Preflight diese als Vorschlag an.
 * **Editor-URL:** Der Link verweist auf eine AEM-Editor-URL anstelle auf die Inhaltsseite. Der Link funktioniert für Sie, während Sie Inhalte erstellen, was leicht zu übersehen ist, aber jeder Besucher landet auf der Authoring-Oberfläche. Preflight schlägt die Inhalts-URL vor.
 * **Fehlendes Fragment:** Der Link verweist auf einen Anker, z. B. `#pricing`, den die Zielseite nicht hat. Die Seite wird weiterhin geöffnet, aber der Leser gelangt an den Anfang der Seite anstatt des Abschnitts, den Sie gemeint haben, sodass es weniger ernst ist als ein defekter Link. Wenn auf der Seite derselbe Anker unterschiedlich großgeschrieben ist, schlägt Preflight den korrigierten Anker vor. Wenn die Zielseite selbst beschädigt ist, wird stattdessen ein **fehlerhafter Link** gemeldet.
-* **Nicht verifizierter Link:** Die Prüfung hat das Zeitlimit überschritten oder ist auf einen Netzwerkfehler gestoßen, oder der Link hat weiterhin `Status 429` zurückgegeben (zu viele Anfragen) oder einen anderen Server-Fehler als `Status 500` oder `Status 501`, z. B. `Status 503`. Preflight kann nicht erkennen, ob der Link funktioniert, daher werden Sie aufgefordert, den Link selbst zu überprüfen, anstatt ihn als beschädigt zu melden.
+* **Nicht verifizierter Link:** Preflight kann nicht erkennen, ob der Link funktioniert. Daher werden Sie aufgefordert, den Link selbst zu überprüfen, anstatt ihn als beschädigt zu melden. Dies geschieht, wenn:
+  * Die Prüfung wird abgebrochen oder es tritt ein Netzwerkfehler auf.
+  * Der Link fordert Sie zur Anmeldung auf: Er gibt `Status 401` zurück oder wird zur Anmeldeseite weitergeleitet.
+  * Der Link gibt `Status 403` (Sie haben möglicherweise keinen Zugriff auf die Seite), `Status 429` (zu viele Anfragen) oder einen Server-Fehler wie `Status 500` oder `Status 503` zurück.
+  * Der Audit hat keine Zeit mehr, bevor die Überprüfung des Links abgeschlossen ist.
+  * Preflight fordert den Link nicht an, da er nicht sicher ist, z. B. einen Link zu einem AEM-Systempfad wie `/libs`.
 
 Ein Link, der erfolgreich aufgelöst wird, wird nicht markiert, selbst wenn mehrere Umleitungen unterwegs sind. Es ist auch kein Link, der zu einer anderen Site umleitet, da es sich nicht mehr um einen internen Link handelt.
 
@@ -43,11 +48,17 @@ Die Prüfung überspringt zwei Arten von Links:
 
 ## Wie die Links überprüft werden
 
-Der Audit überprüft Links aus Ihrer Autorensitzung, sodass sie so angezeigt werden, wie Sie angemeldet sind, um sie zu sehen. Eine Seite, die nur auf der Autoreninstanz vorhanden ist, wird korrekt aufgelöst, anstatt beschädigt auszusehen. Da die Site ausgeführt wird und Sie angemeldet sind, deutet ein Fehler wie `Status 403` oder `Status 500` auf ein Problem mit der verknüpften Seite hin.
+Der Audit überprüft Links aus Ihrer Autorensitzung, sodass sie so angezeigt werden, wie Sie angemeldet sind, um sie zu sehen. Eine Seite, die nur auf der Autoreninstanz vorhanden ist, wird korrekt aufgelöst, anstatt beschädigt auszusehen. Da die Site ausgeführt wird und Sie angemeldet sind, verweist ein Fehler wie `Status 404` auf ein Problem mit der verknüpften Seite.
+
+Links zur Seite, die Sie bearbeiten, einschließlich Links zu einem Abschnitt derselben Seite, werden mit der Seite verglichen, wie sie von Preflight erfasst wurde. Preflight lädt die Seite nicht erneut. Auf einer Website des universellen Editors folgt stattdessen ein Link zu der Seite, die einen Eintrag im Umleitungsblatt enthält, dieser Umleitung.
 
 Links, die der Link-Checker von AEM bereits als ungültig markiert hat, werden in die Prüfung einbezogen, auch wenn der Editor den anklickbaren Link von der Seite entfernt. Sie werden dann erneut überprüft, anstatt sie als vertrauenswürdig anzusehen, sodass ein Link, der seitdem funktioniert hat, nicht gemeldet wird.
 
-Wenn bei einem Check-out eine Zeitüberschreitung auftritt, ein Netzwerkfehler auftritt oder `Status 429` oder ein Server-Fehler zurückgegeben wird, versucht Preflight den Link bis zu zweimal erneut. Ein Link, der bei einem erneuten Versuch funktioniert, wird nicht gemeldet.
+Jeder Link erhält bis zu 30 Sekunden. Eine Prüfung mit Zeitüberschreitung wird nicht wiederholt. Eine Prüfung, bei der ein Netzwerkfehler oder ein Server-Fehler auftritt, wird einmal wiederholt. Ein Link, der bei einem erneuten Versuch funktioniert, wird nicht gemeldet.
+
+Ein Link, den Preflight nicht überprüfen kann, stoppt die Prüfung nicht. Preflight meldet diesen Link als nicht verifiziert und überprüft den Rest. Die Prüfung kann nicht abgeschlossen werden, wenn Ihre Anmeldesitzung nicht mehr gültig ist, z. B. wenn Sie bei jedem von der Autoreninstanz beantworteten Link aufgefordert wurden, sich anzumelden. Siehe [Prüfungen, die nicht abgeschlossen werden konnten](../../audit-results.md#audits-that-could-not-be-completed).
+
+Auf einer langsamen Site kann die Prüfung mehrere Minuten dauern. Wenn die Zeit der Prüfung abgelaufen ist, behalten die bereits geprüften Links ihre Ergebnisse. Die Links, die die Überprüfung nicht abgeschlossen haben, werden als nicht verifiziert und nicht als erfolgreich gemeldet.
 
 Für jeden Ort, an dem ein Link angezeigt wird, wird eine Opportunity gemeldet. Ein fehlerhafter Link, der an drei Stellen verwendet wird, liefert also drei zu behebende Instanzen, von denen jede ihren eigenen Platz auf der Seite hervorhebt. Wenn einer dieser Orte mehr als ein Problem hat, zeigt Preflight sie zusammen auf einer Karte an.
 
