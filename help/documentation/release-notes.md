@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
+source-git-commit: 82dab18ce2ef5c3886ef134ad93f639a9c99c9ae
 workflow-type: tm+mt
-source-wordcount: '6220'
+source-wordcount: '6715'
 ht-degree: 1%
 ---
 
@@ -19,13 +19,35 @@ Auf dieser Seite werden die neuesten Aktualisierungen, neuen Funktionen und Verb
 
 Mit **(Early Access)** gekennzeichnete Funktionen sind auf Anfrage verfügbar. Wenden Sie sich an Ihr Account Team oder Ihren Customer Success Engineer, um sie für Ihr Unternehmen zu aktivieren.
 
-## &#x200B;30. November bis 2. Dezember 2026 {#november-30-december-2-2026}
+## &#x200B;7. bis 9. Dezember 2026 {#december-7-9-2026}
+
+### Verbesserungen
+
+- **Problemklassifizierung aufgrund der Barrierefreiheit** - Ermitteln Sie Best-Practice-Ergebnisse und -Probleme, die manuell überprüft werden müssen, wenn diese Ergebnisse verfügbar sind. Verwenden Sie dazu konsistente Beschriftungen in Problemdetails, Berichten und Exporten.
+- **Details zur Validierung von ARIA-Kennzeichnungen** — Prüfen Sie vor der Bereitstellung, wann vorgeschlagene Kennzeichnungen auf Ihrer Site überprüft wurden, ohne sie zu ändern, anstatt auf einer Kopie.
+- **Personal Agent Traffic Coverage (Early Access)** — Überprüfen Sie den Claude Agent Traffic, sofern verfügbar, und sehen Sie, wann die Zählung begonnen hat, ohne frühere nicht gemessene Tage als Null-Traffic zu behandeln.
+- **Personal Agent Protocol Traffic Accounting (Early Access)** - Traffic-Summen, Erfolgsraten und Diagrammdetails enthalten jetzt Protokolldateiprüfungen von Agenten, wenn diese Anfragen gezählt werden, mit Erläuterungen, wenn nur die Prüfungen einiger Agenten einen Beitrag leisten.
+
+### Fehlerbehebungen
+
+- **Aktionen für Inhaltssicherheitsrichtlinie, Website-Berechtigungen, Website-Sicherheitslücken und Site-übergreifende Skripterstellung anzeigen**, wiederhergestellt.
+- Berechtigungsergebnisse für Insights-Berichte zeigen jetzt betroffene Benutzende, Pfade und empfohlene Berechtigungen an, und die Ergebnisse von Content Security Policy und Core Web Vitals zeigen klarere Empfehlungen an.
+- Projekte, die nur Sites enthalten, auf die Sie nicht mehr zugreifen können, werden jetzt ausgeblendet, bevor Sie die Projektauswahl öffnen oder ein Standard ausgewählt wird.
+- Ein temporärer Verbindungs- oder Server-Fehler entfernt kein verfügbares Navigationselement für die Optimierung des Personal Agents für den Rest der Sitzung mehr.
+- Die Bereitschaft des persönlichen Agenten behält Prüfungen bei, wenn eine Website nicht erreichbar ist, und unterscheidet Verbindungs- oder Zertifikatsprobleme von Zeitüberschreitungen und blockierten Anfragen.
+- Personal Agent Readiness zeigt keine unbestätigten Termine für den nächsten Test mehr an oder verspricht einen wöchentlichen Testplan.
+- Die Personal Agent Optimization blendet den Traffic aus, wenn keine unterstützte Aktivität verfügbar ist, und zeigt dessen Registerkarten an, ohne die Auswahl nach dem Laden zu ändern. Aufgabenansichten, Filter und Bereitstellungsdetails verursachen keine Seitensprünge mehr und keine großen leeren Lücken.
+- Überschriften und Zählungen der blockierten Prüfungen von Personal Agent Sites bleiben jetzt in engen Breiten lesbar.
+- Der Personal Agent Traffic behält jetzt den vollen verfügbaren Protokollzeitraum bei, wenn eine Stichprobenquelle keine gemessenen Agenten hinzufügt, anstatt das Reporting-Fenster unnötig zu verkürzen.
+
+## &#x200B;30. November bis 6. Dezember 2026 {#november-30-december-6-2026}
 
 ### Neue Funktionen
 
 - **Vorschau des Sites Optimizer Insights-Berichts (frühzeitiger Zugriff)** - Testbenutzer können von der Startseite aus einen Bericht öffnen, um zusätzliche Optimierungsmöglichkeiten zu überprüfen, die nach dem prognostizierten Jahreswert mit klaren Prioritätsindikatoren und kompakten Wertzusammenfassungen sortiert sind.
 - **Inhalt frisch** - Original-Inhalt mit empfohlenen Aktualisierungen vergleichen, den Ersatztext bearbeiten und geeignete Aktualisierungen nach einer Überprüfung des Bearbeitungszugriffs bereitstellen. Überprüfen Sie übersprungene Vorschläge und bereitgestellte Aktualisierungen auf speziellen Registerkarten.
 - **Verfolgung des Problemfortschritts (frühzeitiger Zugriff)** - Verfolgen Sie verbleibende und gelöste Probleme mit dem Gesamtfortschritt und den Kategorieaufschlüsselungen. Die Gesamtwerte bleiben stabil, wenn Sie den Opportunity-Typ wechseln.
+- **Tour zu unterbrochenen Backlinks für die Bereitstellung (frühzeitiger Zugriff)** - Führen Sie eine interaktive Anleitung durch, um Fehlerbehebungen auszuwählen, zu überprüfen, wo die Bereitstellung Änderungen schreibt, und bereitgestellte Fehlerbehebungen zu finden.
 
 ### Verbesserungen
 
@@ -35,11 +57,18 @@ Mit **(Early Access)** gekennzeichnete Funktionen sind auf Anfrage verfügbar. W
 - **Call-to-action-Bereitstellung in AEM Multi-Site-Manager (Early Access)** - Wenn Sie eine Fehlerbehebung für eine fehlende call to action oberhalb des Falzes bereitstellen, wählen Sie die Quellseite oder die lokale Kopie aus und überprüfen Sie die Vererbungsfolgen und Zielberechtigungen.
 - **Verfügbarkeit der Preflight-Einstellungen** — In den Einstellungen werden jetzt nur die für den ausgewählten Standort aktivierten Preflight-Prüfungen angezeigt, sodass Sie sich auf die ausgeführten Prüfungen konzentrieren können.
 - **Vollständige Zugriffsanfragen für Personal Agent** — Testbenutzer können den vollständigen Zugriff auf Personal Agent Optimization anfordern, selbst wenn sie sich an den Vertrieb wegen einer anderen Funktion gewandt haben, und sehen, wer wann Zugriff angefordert hat.
+- **Überprüfung der Personal-Agent-Fehlerbehebung (frühzeitiger Zugriff)** — Öffnet die entsprechende Opportunity aus der Bereitschaftsfindung und stellt fest, ob die Vorschläge für die zugehörigen Seiten, andere Seiten oder Fehlerbehebungen gelten, die auf einen neuen Test warten.
+- **Anleitung zur Behebung von personenbezogenen Agenten (Early Access)** - Erhalten Sie spezifische Anleitungen zu Cookie-Einverständnisbarrieren und Inhalten, die Agenten ohne JavaScript nicht lesen können.
+- **Diagnose des Personal-Agent-Protokolls (Early Access)** — Identifizieren Sie die Protokolldateiadresse, die fehlgeschlagen ist, und den Punkt, an dem eine Umleitung die Anfrage gesendet hat.
+- **Blockierte Bereitschaftsprüfungen (Early Access)** - Unterscheiden Sie zwischen auf Ihrer Site abgelehnten und nicht ausgeführten Prüfungen und erhalten Sie Details, die Ihnen bei der Lösung des Zugriffsproblems helfen.
 
 ### Fehlerbehebungen
 
 - Der Personal Agent Traffic speichert jetzt Messwerte aus vollständigen Protokolltagen, wenn andere Tage unvollständig sind, identifiziert ausgeschlossene Tage und macht Datenwarnungen per Klick, Tippen oder Tastatur zugänglich.
-- Bei der Personal Agent Optimization wird jetzt der Traffic ausgeblendet, wenn keine Messungen oder andere unterstützte Aktivitäten anzuzeigen sind, sodass der Fokus weiterhin auf der Bereitschaft liegt.
+- Der Personal Agent Traffic meldet keinen Aufwärts- oder Abwärtstrend mehr, der durch einen einzigen ungewöhnlich geschäftigen Tag bedingt ist, und erklärt, wann zu wenige Besuche verfügbar sind, um den Pfad einer Aufgabe anzuzeigen.
+- Berechtigte Fehlerbehebungen für fehlerhafte Backlinks werden nicht mehr fälschlicherweise für die Bereitstellung in Dispatcher blockiert.
+- Seiten für Sites in einem Projekt werden beim Aktualisieren der Projektliste nicht mehr hinter einem Ladebildschirm ausgeblendet.
+- Änderungen an der Inhaltsaktualisierung werden jetzt mit dem aktuell gespeicherten Text erneut geöffnet, falsche Konfliktwarnungen vermieden und die KI-Umschreibung wird beim Wiederherstellen einer Bearbeitung korrekt wiederhergestellt.
 - Links zur Hilfe-Center-Dokumentation und zu Versionshinweisen werden jetzt in der ausgewählten Sprache geöffnet, wenn Experience League sie unterstützt.
 - Statusbeschriftungen für den Auditbereich werden jetzt umschlossen, anstatt abgeschnitten zu werden.
 
